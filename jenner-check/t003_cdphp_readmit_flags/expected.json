@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T05:00:00Z",
+  "_captured_run_id": "r_0a86e2326b3b4d0a8be8c6a71a686265",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote inp_30day_flag (9 rows, 13 columns).",
+    "NOTE: PROC CONTENTS completed: 9 observations, 15 variables",
+    "NOTE: PROC PRINT completed: 9 observations printed, 9 variables",
+    "NOTE: PROC PRINT completed: 3 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

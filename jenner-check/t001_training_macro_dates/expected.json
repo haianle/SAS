@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T04:50:00Z",
+  "_captured_run_id": "r_0dd58bba9ffb4ecc81270a65e094a336",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA _NULL_",
+    "Ending month is 2019-03-31",
+    "Ending month as sas date literal '31MAR2019'd",
+    "Ending incurred month is 201903",
+    "Production date is 20190401"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

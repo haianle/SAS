@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_training_mm_summary",
+  "source_file": "Duncan's Training.sas",
+  "source_blob_sha": "855495a7c5cf4fed7c68313635765c07269e2cec",
+  "source_commit": "a09ca04b9d61efbcbc60fcce70d16b667b2318a9",
+  "notes": "mm_16/mm_17/all_mm build + incurred_month*rafs_mm PROC FREQ + PROC SUMMARY by incurred_month/engaged_status + first-engaged-year PROC SQL + vintage-level PROC SUMMARY (lines 53-123). Substituted the two `set out.hnor_YYYY_mm_final` external-libname reads with small inline DATALINES matching the kept column shape (member_id, incurred_month, mm, rafs, engaged_status, rafs_mm, partc_revenue, final_landmark_cohort), all fabricated synthetic values. Every WHERE/FORMAT/MERGE/PROC step is the author's own logic, unmodified; added a trailing PROC PRINT so the run produces a listing."
+}

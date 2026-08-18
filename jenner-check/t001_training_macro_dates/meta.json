@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_training_macro_dates",
+  "source_file": "SAS Training 1.txt",
+  "source_blob_sha": "3a3d1ad42510c1ef0e192c2aa9383f067bf2b746",
+  "source_commit": "a09ca04b9d61efbcbc60fcce70d16b667b2318a9",
+  "notes": "Global macro definitions example (lines 1-47): derives prior-month date strings from a production date via CALL SYMPUT + INTNX/PUT. Self-contained (no external data), reproduced unmodified."
+}

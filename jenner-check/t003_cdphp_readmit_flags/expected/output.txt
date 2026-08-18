@@ -1,0 +1,49 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: inp_30day_flag
+Observations:  9
+Variables:     15
+
+Variables (in alphabetical order):
+
+  #  Variable             Type    Len  Format     Label
+---  -------------------  ----  -----  ---------  -----
+  1  Conf_End_Date         Num      8  MMDDYY10.  
+  2  Conf_Start_Date       Num      8  MMDDYY10.  
+  3  end_date              Num      8  MMDDYY10.  
+  4  hcta_engaged_status  Char      1             
+  5  Healthplan_Id_Ref     Num      8             
+  6  ip_Readmit_30         Num      8             
+  7  mbr_uid              Char     10             
+  8  Old_Readmit_30        Num      8             
+  9  Old_Readmit_Days      Num      8             
+ 10  PatientID_ref        Char     10             
+ 11  Prior_End_Date        Num      8  MMDDYY10.  
+ 12  Readmit_30            Num      8             
+ 13  Readmit_90            Num      8             
+ 14  Readmit_Days          Num      8             
+ 15  start_date            Num      8  MMDDYY10.  
+
+-------------------------------------------------------------------------------
+
+
+  Obs  mbr_uid  start_date    end_date  hcta_engaged_status  Readmit_30  Readmit_90  Old_Readmit_30  group_id  counter_in_group
+-----  -------  ----------  ----------  -------------------  ----------  ----------  --------------  --------  ----------------
+    1  MBR0001  01/05/2018  01/09/2018  Y                             1           1               .         1                 1
+    2  MBR0001  01/25/2018  01/28/2018  Y                             0           0               1         1                 2
+    3  MBR0001  06/02/2018  06/05/2018  Y                             .           .               0         1                 3
+    4  MBR0002  02/10/2018  02/14/2018  N                             0           1               .         2                 1
+    5  MBR0002  05/01/2018  05/03/2018  N                             .           .               0         2                 2
+    6  MBR0003  03/01/2018  03/10/2018  Y                             1           1               .         3                 1
+    7  MBR0003  03/15/2018  03/18/2018  Y                             1           1               1         3                 2
+    8  MBR0003  03/25/2018  03/29/2018  Y                             .           .               1         3                 3
+    9  MBR0004  04/01/2018  04/06/2018  O                             .           .               .         4                 1
+
+  Obs  hcta_engaged_status  _FREQ_  ip_Readmit_30  Old_Readmit_30  Readmit_30
+-----  -------------------  ------  -------------  --------------  ----------
+    1  N                         2              0               0           0
+    2  O                         1              0               .           .
+    3  Y                         6              3               3           3
+

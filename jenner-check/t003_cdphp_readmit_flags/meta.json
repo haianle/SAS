@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_cdphp_readmit_flags",
+  "source_file": "2 Inp_Admits - CDPHP.sas",
+  "source_blob_sha": "58e3ca3c4820338a381d197b0452149328a47733",
+  "source_commit": "a09ca04b9d61efbcbc60fcce70d16b667b2318a9",
+  "notes": "30/90-day readmission flag logic (lines 66-147): forward-looking retain(Next_Start_Date) pass sorted descending by admit start/end, a backward-looking retain(Prior_End_Date) pass sorted ascending, and a group_id/counter_in_group running sequence per member. Substituted the PROC SQL join against input1.consolidate_member_detail / input2.inp_admits (UNC-path libraries, healthcare claims domain) with a small fully-synthetic hce_inp_admits DATALINES block (fabricated member/patient IDs and admit dates only, matching the columns the readmit logic consumes) plus an explicit PROC SORT standing in for the original join's ORDER BY. All BY-group retain logic, thresholds, and sort orders are the author's own code, unmodified."
+}

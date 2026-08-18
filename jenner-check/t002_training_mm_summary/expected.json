@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T04:55:00Z",
+  "_captured_run_id": "r_ac0220203d51486da6e6f6d686b4df16",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote all_mm (12 rows, 9 columns).",
+    "NOTE: Table min_engaged created.",
+    "NOTE: Output dataset engaged_rafs_vintage has 6 observations and 7 variables.",
+    "NOTE: PROC PRINT completed: 6 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
